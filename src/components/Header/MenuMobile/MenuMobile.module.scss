@@ -63,6 +63,10 @@
   align-items: center;
   justify-content: center;
   margin-bottom: 30px;
+  img{
+    border-radius: 50%;
+    overflow: hidden;
+  }
 }
 
 .content {
