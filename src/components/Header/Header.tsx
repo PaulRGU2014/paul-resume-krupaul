@@ -114,7 +114,7 @@ const Header: React.FC<HeaderProps> = ({ content }) => {
     return () => clearTimeout(timer);
   }, [isMenuOpen]);
 
-  const menuListNumber = content?.footer_links?.length || 0;
+  const menuListNumber = content?.menu_list?.length || 0;
 
   function handleMenuToggle() {
     if (!isMenuOpen) {
@@ -198,14 +198,19 @@ const Header: React.FC<HeaderProps> = ({ content }) => {
   }, [isMenuOpen]);
 
   useEffect(() => {
+    let lastWidth = window.outerWidth;
     const handleResize = () => {
+      // Mobile browsers fire resize on scroll (URL bar show/hide); ignore height-only changes
+      if (window.outerWidth === lastWidth) {
+        return;
+      }
+      lastWidth = window.outerWidth;
       setIsVisible(true);
       setLastScrollY(0);
       setScrollTimeout(null);
       setScreenWidth(window.outerWidth);
       setIsMenuOpen(false);
       setIsMenuOpening(false);
-      setInitialLoad(true);
     };
 
     window.addEventListener("resize", handleResize);
