@@ -246,11 +246,11 @@
   display: flex;
   position: relative;
   width: 100%;
-  max-width: 480px;
-  height: 350px;
-  aspect-ratio: 3/2;
+  height: 100%;
+  aspect-ratio: 1/1;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 50%;
+  background: #fff;
   @include responsive(md) {
     margin: 0 auto;
     max-height: 200px;
