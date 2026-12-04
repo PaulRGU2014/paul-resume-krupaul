@@ -60,9 +60,9 @@ function MenuContent({
       <ul className={styles.content} ref={menuRef}>
         <Link href="/" className={styles.logo_main}>
           <Image
-            src="/Logo_LT_BW.svg"
+            src="/logo_thelowkeydev.png"
             alt="Logo"
-            width={250}
+            width={175}
             height={175}
             priority={true}
             style={{ objectPosition: "center" }}
