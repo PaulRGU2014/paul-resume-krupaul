@@ -35,9 +35,9 @@ const MenuDesktop: React.FC<MenuDesktopProps> = ({
         <div className={styles.logo}>
           <Link href="/" className={styles.logo_main} tabIndex={0}>
             <Image
-              src="/Logo_LT_BW.svg"
+              src="/logo_thelowkeydev.png"
               alt="Logo"
-              width={120}
+              width={80}
               height={80}
               priority={true}
               style={{ objectPosition: "center" }}

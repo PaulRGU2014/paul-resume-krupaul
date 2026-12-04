@@ -206,13 +206,24 @@
     "slides": [
       {
         "title": "Senior Full-Stack Engineer",
-        "subtitle": "KruPaul — Commerce City, CO | 2020 – Present",
-        "desc": "<ul><li>Led architecture and end-to-end development of full-stack applications using React, Next.js, Node.js, Strapi, and PostgreSQL, improving performance, scalability, and long-term maintainability.</li><li>Owned technical delivery across multiple client projects, ensuring code quality, accessibility, and production readiness.</li><li>Drove cross-functional alignment with design and project management teams, ensuring technical feasibility, UX quality, and on-time delivery.</li><li>Improved system stability by implementing proactive monitoring, resolving high-impact issues, and reducing user-reported bugs.</li><li>Designed and optimized scalable API integrations, reducing load times and improving data throughput for high-traffic applications.</li><li>Introduced reusable component patterns and frontend performance strategies that improved Lighthouse scores and user engagement.</li></ul>",
+        "subtitle": "KruPaul (@thelowkeydev) — Commerce City, CO | 2020 – Present",
+        "desc": "<ul><li>Architected and launched 0→1 full-stack web applications and multi-tenant SaaS products using Next.js (App Router), React, TypeScript, Node.js, and PostgreSQL/Supabase.</li><li>Owned end-to-end technical delivery across client engagements (including ROSS Leaders) and internal platforms (EarlyNest, Invento), translating business requirements into scalable production systems.</li><li>Engineered payment, authentication, and search workflows integrating Stripe (PromptPay), LINE Login, Magic Link auth, Algolia, and headless CMS pipelines (Sanity.io, Strapi).</li><li>Improved frontend performance, accessibility, and production stability through reusable component patterns, Google Tag Manager instrumentation, and Playwright end-to-end testing.</li></ul>",
         "image": {
           "asset": {
-            "_ref": "/works/krupaul.svg"
+            "_ref": "/works/logo_thelowkeydev.webp"
           },
           "alt": "KruPaul"
+        }
+      },
+      {
+        "title": "Founder & Lead Platform Engineer",
+        "subtitle": "KruPaul's Academy — Remote | Oct 2017 – Present",
+        "desc": "<ul><li>Architected and manage an educational web platform (krupaul.com) and Sanity.io CMS workflow supporting 20,000+ subscribers, paid e-book fulfillment, and tiered membership access.</li><li>Built custom security and content-protection controls—including dynamic PDF watermarking and role-based gating—to safeguard downloadable learning resources.</li><li>Designed and implemented companion mobile and web study tools (including bilingual flashcard apps) using React Native, TypeScript, and Node.js to improve student retention.</li><li>Engineered automated multi-channel publishing and live technical broadcast pipelines (OBS Studio, hardware capture) alongside structured curriculum delivery.</li></ul>",
+        "image": {
+          "asset": {
+            "_ref": "/works/Logo_Academy.png"
+          },
+          "alt": "Chronos Interactive"
         }
       },
       {
